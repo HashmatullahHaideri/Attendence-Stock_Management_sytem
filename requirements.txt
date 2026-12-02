@@ -1,0 +1,7 @@
+# Runtime
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2
+openpyxl==3.1.5
+
+# Build
+pyinstaller==6.11.1
